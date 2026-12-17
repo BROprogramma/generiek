@@ -24,7 +24,7 @@ De gegevensdefinitie vormt het hart van de catalogus en geeft een beschrijving v
 
 * **Domein – Naam** De naam van het domein die de verzameling van alle toegestane waarden van het attribuut beschrijft. Als het domein een uitbreidbare waardelijst is, dan is de naam van het domein de naam van die waardelijst en kan er via de naam naar die waardelijst genavigeerd worden.
 
-* **Domein – Type** Het soort domein, bijv. een uitbreidbare waardelijst of een meetwaarde. De mogelijke typen staan beschreven in de paragraaf [Domeinen](# Domeinen). Afhankelijk van het type domein worden er extra metagegevens getoond, zoals bijv. Eenheid, Lengte, Opbouw en Waardebereik. Dit staat bij de betreffende typen in de paragraaf Domeinen beschreven.
+* **Domein – Type** Het soort domein, bijv. een uitbreidbare waardelijst of een meetwaarde. De mogelijke typen staan beschreven in de paragraaf [Domeinen](#domeinen). Afhankelijk van het type domein worden er extra metagegevens getoond, zoals bijv. Eenheid, Lengte, Opbouw en Waardebereik. Dit staat bij de betreffende typen in de paragraaf Domeinen beschreven.
 
 * **Domein – Naam IMBRO/A** Eventueel de naam van het domein van het attribuut voor IMBRO/A, wanneer het uitzonderlijke geval zich voordoet dat er voor IMBRO/A een ander domein geldt dan voor IMBRO.
 
@@ -268,7 +268,7 @@ Bij het domein 'Coördinatenpaar' is het voldoende de naam te geven, omdat de op
 
 Coördinatenpaar voor RD (x,y)
 
-| Domein |  |
+| Domein | |
 | --- | --- |
 | Naam | Meetwaarde 6.3 |
 | Eenheid | m (meter) |
@@ -277,7 +277,7 @@ Coördinatenpaar voor RD (x,y)
 
 Coördinatenpaar voor WGS84 (φ,λ)
 
-| Domein |  |
+| Domein | |
 | --- | --- |
 | Naam | Meetwaarde 2.9 |
 | Eenheid | ° (graden, decimaal) |
@@ -286,7 +286,7 @@ Coördinatenpaar voor WGS84 (φ,λ)
 
 Coördinatenpaar voor ETRS89 (φ,λ)
 
-| Domein |  |
+| Domein | |
 | --- | --- |
 | Naam | Meetwaarde 2.9 |
 | Eenheid | ° (graden, decimaal) |
